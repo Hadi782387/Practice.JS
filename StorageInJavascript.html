@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>storage</title>
+</head>
+<body>
+    <h1>Storage in JavaScript</h1>
+    
+
+    <script>
+        // local storage in js is used to store data with no expiration date 4kb limit it stores only string data
+        localStorage.setItem("name","Yaseen");
+        localStorage.setItem("surname","siddiqui")
+
+        // how to get data from local storage
+        let name = localStorage.getItem("name");
+        console.log("name from local storage is "+name);
+
+        let surname = localStorage.getItem("surname");
+        console.log("surname from local storage is "+surname);
+
+        // how to remove data from local storage
+         localStorage.removeItem("name");
+         localStorage.removeItem("surname");
+
+         // how to update data in local storage set item also overwrites the existing data
+         localStorage.setItem("name","Ahmed");  
+
+         // how to clear all data from local storage
+         localStorage.clear();
+
+         // how to store array in local storage
+         localStorage.setItem("fruits",JSON.stringify(["apple","banana","grapes"]));
+
+        // session storage in js is used to store data for one session . the data is lost when the browser tab is closed 4kb limit
+        sessionStorage.setItem("sessionName","sessionYaseen");
+        sessionStorage.setItem("sessionSurname","sessionSiddiqui");
+
+
+        // cookies in js is used to store data with expiration date . the data is stored even if the browser is closed and reopened until the expiration date is reached limit 5mb
+        document.cookie="user=Yaseen";
+    </script>
+</body>
+</html>

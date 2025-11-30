@@ -1,0 +1,33 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>key up and keydown</title>
+    <style>
+  #status{
+    font-size: 24px;
+    font-weight: bold;
+    color: green;
+    margin-top: 20px;
+  }
+    </style>
+</head>
+<body>
+    
+    <h2>Press any key inside the input box</h2>
+    <input type="text"  id="myinput" placeholder="Type here..."/>
+    <div id="status">waiting for input</div>
+    <script>
+        let input = document.querySelector("#myinput");
+        let status=document.querySelector("#status");
+        input.addEventListener("keydown",function(e){
+            status.textContent = "Key down: " + e.key;
+            status.style.color = "red";
+        });
+        input.addEventListener("keyup",function(e){
+            status.textContent = "Key up: " + e.key;
+             status.style.color = "green";
+        });
+    </script>
+</body>
+</html>

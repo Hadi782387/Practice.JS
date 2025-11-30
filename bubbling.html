@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>bubbling</title>
+    <!-- ager element ke event par listener nhi hoga to event parent par listener dhoondega -->
+     <style>
+        *{
+            margin: 0px;
+            padding: 0px;
+            box-sizing: border-box;
+        }
+        html,body{
+        background-color: blue;
+        }.main{
+            height:100%;
+            width: 100%;
+            background-color: aqua;
+          
+        }
+        .nav{
+              display: flex;
+            align-items: center;
+            justify-content: space-around;
+            height:100%;
+            width: 100%;
+            background-color: rgb(23, 29, 29);
+
+        }
+        a{
+            color: white;
+        }
+        button{
+            padding: 20px 30px;
+            background-color: red;
+            border-radius: 5px;
+        }
+     </style>
+</head>
+<body>
+    <div class="main">
+        <div class="nav">
+            <a href="">main</a><a href="">nav</a>
+            <button>follow and like this post</button>
+        </div>
+    </div>
+    <script>
+        document.querySelector(".nav").addEventListener("click",function(e){
+            alert("clicked")
+        })
+    </script>
+</body>
+</html>

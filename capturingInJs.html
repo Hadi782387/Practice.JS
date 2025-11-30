@@ -1,0 +1,65 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0px;
+            padding: 0px;
+            box-sizing: border-box;
+        }
+        body{
+            background-color: rgb(47, 41, 41);
+        }
+        #A{
+            height: 500px;
+            width: 900px;
+            background-color: aqua;
+        }
+         #B{
+            height: 350px;
+            width: 700px;
+            background-color:brown;
+        }
+          #C{
+            height: 200px;
+            width: 550px;
+            background-color:violet;
+        }.contain{
+            padding-top: 50px;
+            padding-left: 40px;
+           
+        }
+    </style>
+</head>
+<body>
+    <div class="contain">
+    <div id="A">
+        <div id="B">
+            <div id="C">
+                <button>submit</button>
+            </div>
+        </div>
+    </div>
+    </div>
+    <script>
+        let a= document.querySelector("#A");
+        let b= document.querySelector("#B");
+        let c= document.querySelector("#C");
+        let button= document.querySelector("button");
+        a.addEventListener("click",function(e){
+        console.log(" a clicked")
+        },true);
+         b.addEventListener("click",function(e){
+        console.log(" b clicked")
+        });
+         c.addEventListener("click",function(e){
+        console.log(" c clicked")
+        });
+         button.addEventListener("click",function(e){
+        console.log("buttonlicked")
+        });
+    </script>
+</body>
+</html>

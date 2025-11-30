@@ -1,0 +1,72 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Revision</title>
+</head>
+<style>
+    *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+    html,body{
+        background-color: darkblue;
+        color:white;
+    }
+    #main{
+        display: flex;
+        flex-direction: column;
+        margin: 40px;
+        padding: 30px;
+       justify-content: center;
+    }
+     #main .Form{
+        max-width: 300px;
+        display: flex;
+        flex-direction: column;
+        gap:12px;
+     }.card{
+        max-width: 350px;
+        border: 1px solid green;
+        overflow: hiddenl;
+        border-radius: 11px;
+        margin: 40px;
+        padding: 20px;
+     }.card .profile{
+        height: 55px;
+        width: 55px;
+        border-radius: 50%;
+        background-color: red;
+        overflow: hidden;
+        object-fit: cover;
+     }
+     .card p{
+        font-size: 12px;
+     }.card p,h3,h5{
+        margin: 5px;
+     }
+
+</style>
+<body>
+    <div id="main">
+        <form class="Form">
+            <input type="text" placeholder="Enter Your img profile">
+            <input type="text" placeholder="Enter Your Name">
+            <input type="text" placeholder="Enter Your Skill">
+            <input type="text" placeholder="Enter Your Info">
+        <input type="submit" value="">
+        </form>
+    </div>
+
+    <div class="card">
+        <div class="profile">
+            <img src="" alt="">
+        </div>
+        <h3>Yaseen</h3>
+        <h5>Yaseen is good boy </h5>
+        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Dolorem doloremque natus eius eligendi rem debitis?</p>
+    </div>
+  <script src="Form&Cards.js"></script>
+</body>
+</html>

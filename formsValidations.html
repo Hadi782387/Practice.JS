@@ -1,0 +1,60 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>forms and validations</title>
+    <style>
+        *{
+            margin: 0px;
+            padding: 0px;
+            box-sizing: border-box;
+        }
+        html,body{
+            background-color: rgb(36, 33, 33);
+            color:white
+        }
+        form{
+            border: 1px solid green;
+            margin: 30px;
+            padding: 25px;
+            max-width: 750px;
+            small{
+                color: red;
+                font-size: 12px;
+            }
+        }#hide{
+                display: none;
+        }
+    </style>
+</head>
+<body>
+    <form>
+       
+        <input pattern="[a-z] [1-8]" type="text"placeholder="enter your name"id="textname">
+         <div id="hide">
+            <small>name should be greater than 2 letters</small>
+        </div><br><br>
+        <input type="email" placeholder="email"><br><br>
+        <input type="password" placeholder="password"><br><br>
+        <select>
+            <option value="male">Male</option>
+            <option value="female">Female</option>
+            <option value="others">Others</option>
+        </select><br><br>
+        <textarea>tell us about you</textarea><br><br>
+        <input type="submit" value="submit">
+    </form>
+       <script>
+       let textname=document.querySelector("#textname");
+       let form=document.querySelector("form");
+        form.addEventListener("submit",function(e){
+        e.preventDefault();
+        if(textname.value.length<=2){
+            document.querySelector("#hide").style.display="initial";
+        }else{
+        document.querySelector("#hide").style.display="none";
+        }
+    });
+    </script>
+</body>
+</html>

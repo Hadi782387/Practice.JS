@@ -1,0 +1,39 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>excercise</title>
+</head>
+<style>
+ *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+ }
+ ul{
+    padding: 30px;
+    font-size: 25px;
+    margin: 5px;
+ }
+ li{
+    margin: 4px;
+ }
+</style>
+<body>
+    <ul>
+        <li>apple</li>
+        <li>banana</li>
+        <li>kiwi</li>
+        <li>papapya</li>
+        <li>orange</li>
+    </ul>
+    <script>
+    let ul =  document.querySelector("ul")
+    ul.addEventListener("click",function(e){
+     e.target.classList.toggle("line-through")
+     e.target.style.textDecoration="line-through";
+    })
+
+    </script>
+</body>
+</html>
